@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-bag-o-mobi
-bag-o-mobi by Munashir Sanjrani
+# bag-o-mobi
+
+Built by **Munashir Sanjrani** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/bag-o-mobi/
